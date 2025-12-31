@@ -1,0 +1,12 @@
+{
+  "name": "island-pizza",
+  "version": "1.0.0",
+  "description": "Retro pizza website with TypeScript",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  }
+}
